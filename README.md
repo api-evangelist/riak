@@ -91,7 +91,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Riak Agentic Access](https://apis.io/agentic-access/riak/riak-agentic-access/)
+- [Riak KV Agentic Access](https://apis.io/agentic-access/riak/riak-agentic-access/)
 
 #### Collections (7)
 
@@ -105,12 +105,18 @@ Postman and Open Collection request collections.
 - [Riak KV HTTP Mapred Stats API](https://apis.io/collections/riak/open-riak-stats-api/)
 - [Riak KV HTTP Mapred Types API](https://apis.io/collections/riak/open-riak-types-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Riak KV API Rules](https://apis.io/rules/riak/riak-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Riak Authentication](https://apis.io/security/riak/riak-authentication/)
-- [Riak Domain Security](https://apis.io/security/riak/riak-domain-security/)
+- [Riak KV Authentication](https://apis.io/security/riak/riak-authentication/)
+- [Riak KV Domain Security](https://apis.io/security/riak/riak-domain-security/)
 
 ## Where to find this API
 
@@ -123,18 +129,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 25.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 40.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Contract quality | 46.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 0.0 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.3** — agent-aware
+**Agent readiness 18.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -157,8 +163,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/riak/](https://apis.io/providers/riak/).
 
